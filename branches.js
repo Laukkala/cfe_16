@@ -1,1 +1,1 @@
-var branches = ["documentation"]
+var branches = ["documentation", "master"]
